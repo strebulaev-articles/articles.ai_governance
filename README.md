@@ -1,4 +1,16 @@
-# From AI Scaling to AI Governance
+<!-- SEO:START -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23455850.svg)](https://doi.org/10.5281/zenodo.23455850)
+
+**Read:** [landing page](https://strebulaev-articles.github.io/articles.ai_governance/) · [PDF](https://strebulaev-articles.github.io/articles.ai_governance/paper.pdf) · [Zenodo record](https://doi.org/10.5281/zenodo.23455850) · [All publications](https://strebulaev-articles.github.io/)
+
+# From AI Scaling to AI Governance: Technological Revolutions and the Political Economy of Deployment
+
+**Author:** Sergei A. Strebulaev ([ORCID 0009-0006-2710-8910](https://orcid.org/0009-0006-2710-8910)), Independent Researcher
+
+**Keywords:** AI governance, regulatory capture, Carlota Perez, techno-economic paradigms, embedded evaluators, open-weight models, EU AI Act, algorithmic governance, infrastructure rent, Anthropic, METR, policy design
+<!-- SEO:END -->
+
+## About this repository
 
 **Manuscript type:** Perspective / Review Essay
 **Version:** v3 preprint (18 October 2026)
@@ -108,6 +120,13 @@ If you cite this preprint, please use:
   license      = {CC-BY-4.0}
 }
 ```
+
+## Other Publications
+
+<!-- OTHER:START -->
+- [Bridge Contract for Agent Session Governance](https://strebulaev-articles.github.io/articles.bridge_contract_for_agent_session_governance.public/) — [DOI 10.5281/zenodo.24409592](https://doi.org/10.5281/zenodo.24409592)
+- [All papers by Sergei A. Strebulaev](https://strebulaev-articles.github.io/)
+<!-- OTHER:END -->
 
 ## License
 
