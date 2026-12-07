@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://strebulaev-articles.github.io/articles.ai_governance/sitemap.xml
